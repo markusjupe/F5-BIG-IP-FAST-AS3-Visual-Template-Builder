@@ -15,7 +15,7 @@ The builder draws a FAST template as a canvas of blocks (virtual servers, pools,
 - **Outputs** – the FAST template (YAML), the rendered AS3 declaration (JSON), and a `.zip` template set ready to import into BIG-IP FAST.
 - **Import** – load an existing template set (`.zip`) and continue editing it.
 - **Projects** – save and reopen work in progress as a project file.
-- **Starting points** – begin from a built-in F5 FAST template (see `templatesets/`) or from an empty canvas.
+- **Starting points** – begin from a built-in F5 FAST template or from an empty canvas.
 - **Undo / redo**.
 - **Single file, no install** – one HTML file that runs in any modern browser, offline. No external scripts, fonts or network calls; a strict Content-Security-Policy enforces this.
 
@@ -25,7 +25,7 @@ The builder draws a FAST template as a canvas of blocks (virtual servers, pools,
 
 ![Form preview](docs/form-preview.png)
 
-**F5 built-in templates** – the FAST template set shipped in `templatesets/`, each marked as validated (examples are demo only):
+**F5 built-in templates** – the FAST template set built into the builder, each marked as validated (examples are demo only):
 
 ![F5 built-in templates](docs/builtin-templates.png)
 
@@ -46,8 +46,6 @@ The builder draws a FAST template as a canvas of blocks (virtual servers, pools,
 | Path | Content |
 | --- | --- |
 | `f5-bigip-fast-as3-visual-template-builder.html` | The builder (single self-contained file) |
-| `templatesets/bigip-fast-templates/` | FAST template set with the building blocks (`_*.yaml`) and complete templates (e.g. `http.yaml`, `microsoft_exchange.yaml`, `bluegreen.yaml`) |
-| `templatesets/examples/` | Example input files (`.mst`, `.yaml`, `.yml`) |
 | `docs/` | Screenshots |
 
 ## Notes and limitations
