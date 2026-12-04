@@ -2,8 +2,6 @@
 
 Build, validate and export **F5 BIG-IP FAST** templates by drag and drop, without hand-writing YAML.
 
-![F5 BIG-IP FAST (AS3) Visual Template Builder](docs/screenshot-builder.png)
-
 The builder draws a FAST template as a canvas of blocks (virtual servers, pools, monitors, profiles, certificates, policies and more). Blocks are connected by "cables", so references such as a virtual server using a pool are visible at a glance. Each block's settings can be exposed as form fields for the people who deploy the template.
 
 ## Features
@@ -21,17 +19,76 @@ The builder draws a FAST template as a canvas of blocks (virtual servers, pools,
 
 ## Screenshots
 
-**Form preview** – what the operator sees in FAST when deploying the template, with the installation notes:
+All screenshots are taken at 2x resolution in the browser; the full-size images are in [`docs/screens/`](docs/screens/).
 
-![Form preview](docs/form-preview.png)
+### Canvas and inspector
 
-**F5 built-in templates** – the FAST template set built into the builder, each marked as validated (examples are demo only):
+**Canvas overview** – blocks, cables and the status line:
 
-![F5 built-in templates](docs/builtin-templates.png)
+![Canvas overview](docs/screens/01-canvas-overview.png)
+
+**Block selected** – the inspector shows the settings of the selected pool (`pool_web`):
+
+![Block selected](docs/screens/02-block-selected-inspector.png)
+
+**Inspector scrolled** – lower settings of the same block, including the fixed and form-field switches:
+
+![Inspector scrolled](docs/screens/03-inspector-scrolled.png)
+
+**Palette scrolled** – the lower part of the block palette (pools, nodes, monitors and more):
+
+![Palette scrolled](docs/screens/04-palette-scrolled.png)
+
+### Checks and outputs
+
+**Checks** – validation result with warnings and info messages:
+
+![Checks](docs/screens/05-checks.png)
+
+**Form preview tab** – what the operator sees in FAST, and the same tab scrolled down:
+
+![Form preview tab](docs/screens/06-form-preview-tab.png)
+![Form preview tab scrolled](docs/screens/07-form-preview-tab-scrolled.png)
+
+**FAST template (YAML)** – the generated template:
+
+![FAST template YAML](docs/screens/08-fast-template-yaml.png)
+
+**Rendered AS3** – the AS3 declaration rendered with the form values:
+
+![Rendered AS3](docs/screens/09-rendered-as3.png)
+
+### Templates and export
+
+**F5 built-in templates** – the FAST template set built into the builder, each marked as validated:
+
+![F5 built-in templates](docs/screens/10-builtin-templates-top.png)
+
+The examples section at the bottom of the same list (examples are demo only):
+
+![Built-in examples](docs/screens/11-builtin-templates-examples.png)
 
 **Export template set** – sets the zip file name, version and template name that FAST will use:
 
-![Export template set](docs/export.png)
+![Export template set](docs/screens/12-export-dialog.png)
+
+### Form preview in its own window
+
+**Form preview window** – the operator form in a separate window, shown at its normal width, then scrolled and with the rendered AS3 open:
+
+![Form preview window](docs/screens/14-form-preview-window.png)
+![Form preview window scrolled](docs/screens/15-form-preview-window-scrolled.png)
+![Form preview window with rendered AS3](docs/screens/17-form-preview-window-rendered-as3.png)
+
+### Resizing
+
+**Narrow browser window** – the builder stacks its panels below 900 px wide:
+
+![Narrow browser window](docs/screens/13-responsive-narrow.png)
+
+**Form preview window, narrow** – the operator form in a narrow window:
+
+![Form preview window, narrow](docs/screens/18-form-preview-window-narrow.png)
 
 ## Quick start
 
@@ -46,7 +103,7 @@ The builder draws a FAST template as a canvas of blocks (virtual servers, pools,
 | Path | Content |
 | --- | --- |
 | `f5-bigip-fast-as3-visual-template-builder.html` | The builder (single self-contained file) |
-| `docs/` | Screenshots |
+| `docs/screens/` | Screenshots of all features (2x resolution) |
 
 ## Notes and limitations
 
