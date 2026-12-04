@@ -1,0 +1,36 @@
+{{!
+  ** FOR DEMONSTRATION PURPOSES--NOT INTENDED FOR USE IN PRODUCTION **
+  This template is an example of how one might build a simple HTTP application with load balancing.
+  It allows the user to provide a virtual IP address and port along with a list of HTTP server addresses.
+  The user-supplied values are inserted when the template is rendered, yielding an AS3 declaration
+  suitable for submission to BIG-IP.
+}}
+{
+  "class": "ADC",
+  "schemaVersion": "3.0.0",
+  "{{tenant_name}}": {
+    "class": "Tenant",
+    "{{application_name}}": {
+      "class": "Application",
+      "template": "http",
+      "serviceMain": {
+        "class": "Service_HTTP",
+        "virtualPort": {{virtual_port::integer}},
+        "virtualAddresses": ["{{virtual_address}}"],
+        "pool": "{{application_name}}_web_pool"
+      },
+      "{{application_name}}_web_pool": {
+        "class": "Pool",
+        "monitors": [
+          "http"
+        ],
+        "members": [
+          {
+            "servicePort": {{server_port::integer}},
+            "serverAddresses": {{server_addresses::array}}
+          }
+        ]
+      }
+    }
+  }
+}
