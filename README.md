@@ -4,6 +4,12 @@ Build, validate and export **F5 BIG-IP FAST** templates by drag and drop, withou
 
 The builder draws a FAST template as a canvas of blocks (virtual servers, pools, monitors, profiles, certificates, policies and more). Blocks are connected by "cables", so references such as a virtual server using a pool are visible at a glance. Each block's settings can be exposed as form fields for the people who deploy the template.
 
+## Tested with
+
+- F5 BIG-IP TMOS 17.5.1
+- f5-appsvcs-templates-1.27.0-1
+- f5-appsvcs-3.57.0-13
+
 ## Features
 
 - **Visual canvas** – drag blocks from the palette, connect them, and arrange them in LTM order.
