@@ -19,6 +19,20 @@ The builder draws a FAST template as a canvas of blocks (virtual servers, pools,
 - **Undo / redo**.
 - **Single file, no install** – one HTML file that runs in any modern browser, offline. No external scripts, fonts or network calls; a strict Content-Security-Policy enforces this.
 
+## Screenshots
+
+**Form preview** – what the operator sees in FAST when deploying the template, with the installation notes:
+
+![Form preview](docs/form-preview.png)
+
+**F5 built-in templates** – the FAST template set shipped in `templatesets/`, each marked as validated (examples are demo only):
+
+![F5 built-in templates](docs/builtin-templates.png)
+
+**Export template set** – sets the zip file name, version and template name that FAST will use:
+
+![Export template set](docs/export.png)
+
 ## Quick start
 
 1. Download `F5-BIG-IP-FAST-AS3-Visual-Template-Builder.html` from the [latest release](../../releases/latest), or use the copy in this repository.
